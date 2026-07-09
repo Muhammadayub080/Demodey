@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Auto1 Tailwind Clone</title>
+</head>
+
+<body class="bg-gray-50">
+
+    <div class="flex items-center justify-between bg-white px-12 py-4 shadow-sm border-b border-gray-100">
+
+        <div class="flex items-center space-x-10">
+            <div class="text-2xl font-black italic tracking-tighter text-[#003399]">
+                AUTO<span class="bg-[#f78f1e] text-white px-2 py-0.5 rounded ml-0.5 not-italic">1</span>.com
+            </div>
+
+            <div class="hidden md:flex space-x-8">
+                <a href="#" class="text-gray-900 font-semibold hover:text-orange-500 transition">Buy cars</a>
+                <a href="#" class="text-gray-900 font-semibold hover:text-orange-500 transition">Sell cars</a>
+            </div>
+        </div>
+
+        <div class="flex items-center space-x-6">
+
+            <button class="flex items-center text-sm font-semibold text-gray-800 hover:text-gray-600">
+                Company
+                <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                </svg>
+            </button>
+
+            <div class="h-6 w-px bg-gray-300"></div>
+
+            <button class="flex items-center text-sm font-semibold text-gray-800">
+                <span class="mr-1">🌐</span> EN
+                <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                </svg>
+            </button>
+
+
+
+
+
+            <div class="h-6 w-px bg-gray-300"></div>
+
+            <div class="flex items-center space-x-3">
+                <a href="#"
+                    class="flex items-center bg-[#f78f1e] text-white px-6 py-2.5 rounded font-bold hover:bg-orange-600 transition">
+                    <svg class="w-4 h-4 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z"
+                            clip-rule="evenodd"></path>
+                    </svg>
+                    Log in
+                </a>
+                <a href="#"
+                    class="border-2 border-[#f78f1e] text-[#f78f1e] px-6 py-2 rounded font-bold hover:bg-orange-50 transition">
+                    Sign up
+                </a>
+
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="relative min-h-screen flex flex-col items-center justify-center py-20 px-4 bg-dots">
+
+        <div class="max-w-4xl text-center mb-10">
+            <h1 class="text-4xl md:text-6xl font-medium text-gray-900 tracking-tight leading-tight">
+                Europe’s largest wholesale platform for <br class="hidden md:block"> used cars
+            </h1>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-0 w-full max-w-6xl relative">
+
+            <div class="flex flex-col items-center md:items-end text-center md:text-right pr-0 md:pr-16 pb-20 md:pb-0">
+                <h2 class="text-3xl font-bold text-blue-700 mb-6">Buy cars</h2>
+                <ul class="text-gray-600 space-y-3 mb-8 text-lg">
+                    <li>3,000+ cars added daily</li>
+                    <li>30,000+ cars in stock</li>
+                    <li>Reliable documentation of car condition</li>
+                </ul>
+                <button
+                    class="bg-[#23459c] hover:bg-blue-900 text-white font-semibold py-3 px-10 rounded-md transition-all shadow-lg active:scale-95">
+                    Start buying
+                </button>
+
+                <div class="mt-12 md:absolute md:left-[-15%] md:bottom-[-20%] w-[350px] md:w-[500px]">
+                    <img src="https://auto1-homepage.prod.mp.auto1.cloud/static/optimized/blue-car-hp-left-bmw@2x.webp"
+                        alt="">
+                </div>
+            </div>
+
+            <div
+                class="flex flex-col items-center md:items-start text-center md:text-left pl-0 md:pl-16 border-t md:border-t-0 md:border-l border-gray-200 pt-20 md:pt-0">
+                <h2 class="text-3xl font-bold text-orange-500 mb-6">Sell cars</h2>
+                <ul class="text-gray-600 space-y-3 mb-8 text-lg">
+                    <li>Sell cars within 24 hours for the highest prices</li>
+                    <li>Full transport and document handling</li>
+                    <li>60,000+ dealers bid on your car</li>
+                </ul>
+                <button
+                    class="bg-[#ff8a3d] hover:bg-orange-600 text-white font-semibold py-3 px-10 rounded-md transition-all shadow-lg active:scale-95">
+                    Start selling
+                </button>
+
+                <div class="mt-12 md:absolute md:right-[-15%] md:bottom-[-20%] w-[350px] md:w-[500px]">
+                    <img src="https://auto1-homepage.prod.mp.auto1.cloud/static/optimized/orange-car-hp-right-mercedez@2x.webp
+" alt="">
+                </div>
+            </div>
+
+        </div>
+        <h1 class="text-3xl font-medium mt-20">More than 3,000 cars added daily</h1>
+    </div>
+
+
+
+
+
+
+    <div class="flex gap-4 mx-60">
+        <div>
+            <img src="https://auto1-homepage.prod.mp.auto1.cloud/static/cars/sr-x2-HP11028_e1a757fe6aa140031e876528160137d2.webp"
+                alt="">
+            <div class="h-20 bg-white px-4 text-xs text-center font-medium py-5">
+                <h1>Toyota RAV 4 2.0 D-4D <br>Active</h1>
+            </div>
+        </div>
+        <div>
+            <img src="https://auto1-homepage.prod.mp.auto1.cloud/static/cars/sr-x2-PM85095_11a6df8ac1a8e1863fa7c4afa026e067.webp"
+                alt="">
+            <h1 class="h-20 bg-white  px-4 text-xs text-center font-medium py-5">Audi A4 2.0 TDI Sport</h1>
+        </div>
+        <div>
+            <img src="https://auto1-homepage.prod.mp.auto1.cloud/static/cars/sr-x2-BN10934_715dfcc28ced46ca59ac73c1822a0fad.webp"
+                alt="">
+            <h1 class="h-20 bg-white px-4 text-xs text-center font-medium py-5">Renault Megane 1.5 dCi Energy Intens
+            </h1>
+        </div>
+        <div>
+            <img src="https://auto1-homepage.prod.mp.auto1.cloud/static/cars/sr-x2-DB22217_0a1889b370a2fff27d4ba3033be7a79a.webp"
+                alt="">
+            <h1 class="h-20 bg-white px-4 text-xs text-center font-medium py-5">Mercedes-Benz CLS-Klasse CLS 350 CGI
+            </h1>
+        </div>
+        <div>
+            <img src="https://auto1-homepage.prod.mp.auto1.cloud/static/cars/sr-x2-200d8180_overview_front_left.webp"
+                alt="">
+            <h1 class="h-20 bg-white px-4 text-xs text-center font-medium py-5">Alfa Romeo Giulietta 1.6 JTDM
+                Progression</h1>
+        </div>
+        <div>
+            <img src="https://auto1-homepage.prod.mp.auto1.cloud/static/cars/sr-x2-US92608_05e421b8705b7adf940302d59a8ba9f1.webp"
+                alt="">
+            <h1 class="h-20 bg-white px-4 text-xs text-center font-medium py-5   ">BMW X1 sDrive 16d</h1>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="flex gap-4 mx-60 my-10">
+        <div><img src="https://auto1-homepage.prod.mp.auto1.cloud/static/optimized/brands/volkswagen@2x.webp" alt="">
+        </div>
+        <div><img src="https://auto1-homepage.prod.mp.auto1.cloud/static/optimized/brands/mercedes@2x.webp" alt="">
+        </div>
+        <div><img src="https://auto1-homepage.prod.mp.auto1.cloud/static/optimized/brands/bmw@2x.webp" alt=""></div>
+        <div><img src="https://auto1-homepage.prod.mp.auto1.cloud/static/optimized/brands/ford@2x.webp" alt=""></div>
+        <div><img src="https://auto1-homepage.prod.mp.auto1.cloud/static/optimized/brands/skoda@2x.webp" alt=""></div>
+        <div><img src="https://auto1-homepage.prod.mp.auto1.cloud/static/optimized/brands/audi@2x.webp" alt=""></div>
+        <div><img src="https://auto1-homepage.prod.mp.auto1.cloud/static/optimized/brands/smart@2x.webp" alt=""></div>
+        <div><img src="https://auto1-homepage.prod.mp.auto1.cloud/static/optimized/brands/renault@2x.webp" alt=""></div>
+        <div><img src="https://auto1-homepage.prod.mp.auto1.cloud/static/optimized/brands/hyundai@2x.webp" alt=""></div>
+        <div><img src="https://auto1-homepage.prod.mp.auto1.cloud/static/optimized/brands/seat@2x.webp" alt=""></div>
+        <div><img src="https://auto1-homepage.prod.mp.auto1.cloud/static/optimized/brands/fiat@2x.webp" alt=""></div>
+        <div><img src="https://auto1-homepage.prod.mp.auto1.cloud/static/optimized/brands/toyota@2x.webp    " alt="">
+        </div>
+        <div><img src="https://auto1-homepage.prod.mp.auto1.cloud/static/optimized/brands/kia@2x.webp" alt=""></div>
+        <div><img src="https://auto1-homepage.prod.mp.auto1.cloud/static/optimized/brands/peugeot@2x.webp" alt=""></div>
+        <div><img src="https://auto1-homepage.prod.mp.auto1.cloud/static/optimized/brands/mini@2x.webp" alt=""></div>
+        <div><img src="https://auto1-homepage.prod.mp.auto1.cloud/static/optimized/brands/mazda@2x.webp" alt=""></div>
+        <div><img src="https://auto1-homepage.prod.mp.auto1.cloud/static/optimized/brands/citroen@2x.webp" alt=""></div>
+        <div><img src="https://auto1-homepage.prod.mp.auto1.cloud/static/optimized/brands/volvo@2x.webp" alt=""></div>
+        <div><img src="https://auto1-homepage.prod.mp.auto1.cloud/static/optimized/brands/dacia@2x.webp" alt=""></div>
+        <div><img src="https://auto1-homepage.prod.mp.auto1.cloud/static/optimized/brands/nissan@2x.webp" alt=""></div>
+
+    </div>
+
+
+
+
+
+
+    <div class=" bg-white flex mx-40 my-15 py-14 pl-10 rounded-3xl">
+        <div>
+            <h1 class="font-medium text-3xl mb-5">Grow your business with AUTO1.com</h1>
+            <h1 class="font-normal text-lg mb-5">AUTO1.com is Europe’s largest wholesale platform for used cars. We
+                support your business growth with our digital buying and selling solutions, best-in-class Europe-wide
+                transport solutions and dedicated account managers.</h1>
+            <h1 class="font-normal text-lg">More than 60,000 partners in over 30 European countries already use
+                AUTO1.com for the efficient purchase and sale of used cars. Benefit as well from a constant stock of
+                over 30,000 inspected used cars as well as fast and easy B2B Remarketing.</h1>
+        </div>
+        <div class="ml-20">
+            <img src="https://auto1-homepage.prod.mp.auto1.cloud/static/optimized/map@2x.webp" alt="">
+        </div>
+    </div>
+
+
+
+
+
+
+
+    <div class=" bg-white flex mx-40 my-20 py-14 pl-10 rounded-xl border-l-10 border-blue-900">
+        <div>
+            <h1 class="font-medium text-3xl mb-5">Buying cars with AUTO1.com</h1>
+            <h1 class="font-normal text-lg mb-5">Get access to Europe-wide inventory and choose from over 30,000 cars in
+                stock and 3,000 new cars added daily! Buy cars fast and easy entirely online and without time-consuming
+                physical auctions,minimum purchase quantities, or hidden fees.</h1>
+            <h1 class="font-medium text-lg mb-10">With our AUTO1.com app, you can buy anytime, anywhere.</h1>
+            <button class="w-52 h-16 bg-blue-900 rounded-2xl text-white font">
+                <h1 class="font-bold text-xl">Start buying</h1>
+            </button>
+        </div>
+        <div class="mr-16 ">
+            <img class="" src="https://auto1-homepage.prod.mp.auto1.cloud/static/optimized/HOME-en@2x.webp" alt="">
+
+            <div class="flex gap-2 m-5 justify-end">
+                <div class=""><img class="h-10 w-10"
+                        src="https://auto1-homepage.prod.mp.auto1.cloud/2.51.0/images/icon-a-1@2x.webp" alt=""></div>
+                <div class="flex gap-2">
+                    <button class="h-10 w-35 bg-black rounded text-white"><img
+                            src="https://auto1-homepage.prod.mp.auto1.cloud/2.51.0/images/google-play-universal.svg"
+                            alt=""></button>
+                    <button class="h-10 w-35 bg-black rounded text-white"><img
+                            src="https://auto1-homepage.prod.mp.auto1.cloud/2.51.0/images/app-store-universal.svg"
+                            alt=""></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+    <div class=" bg-white flex mx-40 my-20 py-14 pl-10 rounded-xl border-l-8 border-orange-400">
+        <div>
+            <h1 class="font-medium text-3xl mb-5">Selling cars with AUTO1.com</h1>
+            <h1 class="font-normal text-lg mb-5">Sell cars that do not fit in your portfolio easily, and entirely online
+                to 60,000 dealers and achieve the highest prices! AUTO1.com ensures a fast and easy process and is
+                always your only contracting party to ensure a single point of contact even on cross-border
+                transactions.</h1>
+            <h1 class="font-medium text-lg mb-10">With our AUTO1 EVA app you can easily digitize your trade-ins and sell
+                them within 24 hours easily online.</h1>
+            <button class="w-52 h-16 bg-orange-400 rounded-2xl text-white font">
+                <h1 class="font-bold text-xl">Start selling</h1>
+            </button>
+        </div>
+        <div class="mr-16 ">
+            <img class="" src="https://auto1-homepage.prod.mp.auto1.cloud/static/optimized/screenshot-2@2x.webp" alt="">
+
+            <div class="flex gap-2 m-5 justify-end">
+                <div class=""><img class="h-10 w-10"
+                        src="https://auto1-homepage.prod.mp.auto1.cloud/2.51.0/images/icon-eva@2x.webp" alt=""></div>
+                <div class="flex gap-2">
+                    <button class="h-10 w-35 bg-black rounded text-white"><img
+                            src="https://auto1-homepage.prod.mp.auto1.cloud/2.51.0/images/google-play-universal.svg"
+                            alt=""></button>
+                    <button class="h-10 w-35 bg-black rounded text-white"><img
+                            src="https://auto1-homepage.prod.mp.auto1.cloud/2.51.0/images/app-store-universal.svg"
+                            alt=""></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+    <div class=" bg-white flex mx-40 my-20 rounded-xl ">
+        <div class="my-14 ml-10">
+            <h1 class="font-medium text-3xl mb-5">What makes AUTO1.com different?</h1>
+            <h1 class="font-normal text-lg mb-5">AUTO1.com offers its car trading professionals exclusive access to a
+                stock of <br> more than 30,000 inspected used cars, while taking care of the whole B2B <br> transaction.
+                This includes transport, car and document handling!</h1>
+            <h1 class="font-normal text-lg mb-5">Working with AUTO1.com removes any barriers of buying and selling cars
+                <br> across Europe and makes car trading faster, easier and 100% digital. Start now <br> by registering
+                for free and benefit from our digital solutions!
+            </h1>
+            <div class="flex">
+                <div class="flex items-center justify-center p-4">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="3"
+                        stroke="currentColor" class="w-7 h-7 text-black">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5" />
+                    </svg>
+                </div>
+                <h1 class="font-medium text-lg mt-4">Dedicated account managers</h1>
+            </div>
+            <div class="flex">
+                <div class="flex items-center justify-center p-4">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="3"
+                        stroke="currentColor" class="w-7 h-7 text-black">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5" />
+                    </svg>
+                </div>
+                <h1 class="font-medium text-lg mt-4">Large brand-independent variety of cars</h1>
+            </div>
+            <div class="flex">
+                <div class="flex items-center justify-center p-4">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="3"
+                        stroke="currentColor" class="w-7 h-7 text-black">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5" />
+                    </svg>
+                </div>
+                <h1 class="font-medium text-lg mt-4">Large brand-independent variety of cars</h1>
+            </div>
+        </div>
+
+
+
+
+        <div class="w-100 h-140 bg-blue-900 rounded-2xl flex flex-col items-center gap-2 mx-20">
+            <h1 class=" text-2xl font-medium text-white mt-10 mb-5">Register for free now</h1>
+            <input class="w-80 h-12 bg-white rounded-xl pl-3 my-2" placeholder="Company name" type="text">
+            <input class="w-80 h-12 bg-white rounded-xl pl-3 my-2" placeholder="Password" type="text">
+            <input class="w-80 h-12 bg-white rounded-xl pl-3 my-2" placeholder="E-Mail" type="text">
+            <h1 class="text-xl font-medium text-white">On Auto1.com I'm interested in:</h1>
+            <div class="flex justify-center gap-4">
+                <input class="" type="checkbox">
+                <h2 class="text-xl text-white">Buying</h2>
+                <input class="" type="checkbox">
+                <h2 class="text-xl text-white">Selling</h2>
+            </div>
+            <button class="bg-orange-400 rounded text-xl font-medium">
+                <h1 class="justify-center text-white mx-25 my-3">Sign up now</h1>
+            </button>
+            <h1 class="text-white text-xs">Already have an account? Log in</h1>
+            <h1 class="text-center text-white text-xs">By signing up, you hereby accept our<br>Terms and conditions</h1>
+        </div>
+
+    </div>
+
+
+    <h1 class="text-5xl font-semibold flex justify-center mb-20">AUTO1.com in the press</h1>
+
+
+
+
+    <div class="flex gap-7 mx-50 mb-17">  
+        <div><img src="https://auto1-homepage.prod.mp.auto1.cloud/static/optimized/logos/press_logos1@2x.webp" alt=""></div>
+        <div><img src="https://auto1-homepage.prod.mp.auto1.cloud/static/optimized/logos/press_logos2@2x.webp" alt=""></div>
+        <div><img src="https://auto1-homepage.prod.mp.auto1.cloud/static/optimized/logos/press_logos3@2x.webp" alt=""></div>
+        <div><img src="https://auto1-homepage.prod.mp.auto1.cloud/static/optimized/logos/press_logos4@2x.webp" alt=""></div>
+        <div><img src="https://auto1-homepage.prod.mp.auto1.cloud/static/optimized/logos/press_logos5@2x.webp" alt=""></div>
+        <div><img src="https://auto1-homepage.prod.mp.auto1.cloud/static/optimized/logos/press_logos6@2x.webp" alt=""></div>
+        <div><img src="https://auto1-homepage.prod.mp.auto1.cloud/static/optimized/logos/press_logos7@2x.webp" alt=""></div>
+        <div><img src="https://auto1-homepage.prod.mp.auto1.cloud/static/optimized/logos/press_logos18@2x.webp" alt=""></div>
+    </div>
+
+
+
+    <div class=" py-20 px-40 bg-white">
+        <div class="flex gap-20 border-b-1 border-b-gray-500">
+            <div class="flex flex-col gap-3 text-sm text-gray-500 ">
+                <img class="mb-7 " src="https://auto1-homepage.prod.mp.auto1.cloud/2.51.0/images/logo.svg" alt="">
+                <h1>AUTO1.com GmbH</h1>
+                <h1>Bergmannstrasse 72</h1>
+                <h1>10961 Berlin</h1>
+                <h1>Germany</h1>
+                <div class="mt-30 mb-5"><h1>© AUTO1.com</h1></div>
+            </div>
+            <div class="flex flex-col gap-3 text-sm font-medium">
+                <h1 class="mb-7 font-semibold">Our Services</h1>
+                <h1>Buying cars</h1>
+                <h1>Selling cars</h1>
+                <h1>Germany</h1>
+            </div>
+            <div class="flex flex-col gap-3 text-sm font-medium">
+                <h1 class="mb-7 font-semibold">Our apps</h1>
+                <img class="w-7 h-7" src="https://auto1-homepage.prod.mp.auto1.cloud/static/icons/footer-buy-app@2x.webp" alt="">
+                <h1 class="text-xs text-gray-500">Buying cars</h1>
+                <h1>App Store</h1>
+                <h1>Google Play</h1>
+                <img class="w-7 h-7" src="https://auto1-homepage.prod.mp.auto1.cloud/static/icons/footer-sell-app@2x.webp" alt="">
+                <h1 class="text-xs text-gray-500">Selling cars</h1>
+                <h1>App Store</h1>
+                <h1>Google Play</h1>
+            </div>
+            <div class="flex flex-col gap-3 text-sm font-medium">
+                <h1 class="mb-7 font-semibold">Your account</h1>
+                <h1>Sign up now</h1>
+                <h1>Log in</h1>
+                <h1>I forgot my password</h1>
+            </div>
+            <div class="flex flex-col gap-3 text-sm font-medium">
+                <h1 class="mb-7 font-semibold">Contact us</h1>
+                <h1 class="">Contact AUTO1.com</h1>
+                <h1 class="text-xs text-gray-500 mt-3 ">Buying cars</h1>
+                <h1>DE: +49 30 837 99 333</h1>
+                <h1>AT: +43 14 35 0253</h1>
+                <h1 class="text-xs text-gray-500 mt-3">Selling cars</h1>
+                <h1>DE: +49 30 837 98 350</h1>
+                <h1>AT: +43 14 35 0253</h1>
+            </div>
+            <div class="flex flex-col gap-3 text-sm font-medium">
+                <h1 class="mb-7 font-semibold">Our company</h1>
+                <h1>About us</h1>
+                <h1>Jobs</h1>
+                <h1>Data privacy</h1>
+                <h1>T&C</h1>
+                <h1>Imprint</h1>
+                <h1>News & press</h1>
+            </div>
+            
+        </div>
+    </div>
+
+</body>
+
+
+</html>
